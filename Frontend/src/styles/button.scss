@@ -1,0 +1,37 @@
+.button {
+  border: none;
+  outline: none;
+  padding-inline: 1.5rem;
+  padding-block: 0.75rem;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  &.primary-button {
+    background-color: #00d9a3;
+    color: #1a1f27;
+
+    &:hover {
+      background-color: #00edb3;
+      box-shadow: 0 4px 20px rgba(0, 217, 163, 0.35);
+      transform: translateY(-1px);
+    }
+  }
+
+  &:active {
+    transform: scale(0.97) translateY(0);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
